@@ -1,6 +1,7 @@
 
 import { groq } from "../lib/ai/client";
 
+
 async function main() {
   const response = await groq.chat.completions.create({
     model: "openai/gpt-oss-20b",
